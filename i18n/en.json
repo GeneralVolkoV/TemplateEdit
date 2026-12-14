@@ -1,0 +1,30 @@
+{
+	"@metadata": {
+		"authors": [ "VolkoV" ]
+	},
+	"templateedit": "Template Edit",
+	"templateedit-description": "Edit Form for used Templates",
+	"templateedit-unknown": "Unknown Article",
+	"templateedit-continue": "Continue",
+	"templateedit-save": "Save",
+	"templateedit-showstartingform": "Please enter the article you would like to edit:",
+	"templateedit-showselecttemplateform": "Please select the template you would like to edit:",
+	"templateedit-showeditform": "Please edit the template:",
+	"templateedit-templatecreated": "Template $1 created",
+	"templateedit-notemplatecreated": "Page created",
+	"templateedit-createwithtemplate": "Create with [[{{ns:Template}}:$1]]:",
+	"templateedit-templateeditortitle": "Template:$1/Editor",
+	"templateedit-noeditor": "Error, no editor defined!",
+	"templateedit-mustfield": "Obligatory!",
+	"templateedit-remove": "Remove",
+	"templateedit-editformintro": "[[:$1]] - definition of editor: [[{{ns:Template}}:$2/Editor]]",
+	"templateedit-fieldundefined": "Field is not (yet) defined!",
+	"templateedit-oldfieldstitle": "Old Fields",
+	"templateedit-oldfield": "Field is not valid (anymore) or not defined!",
+	"templateedit-articlesaved": "Article saved.",
+	"templateedit-templateedited": "Template $1 edited.",
+	"templateedit-missingdescription": "(Description missing).",
+	"templateedit-error-nosource": "The article is empty or contains no templates.",
+	"templateedit-error-notemplate": "The selected template does not exist (anymore) in this article.",
+	"templateedit-error-brackets": "The number of \"{{\" and \"}}\" in the article is not equal (difference: $1)."
+}

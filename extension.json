@@ -1,0 +1,31 @@
+{
+	"name": "Template Edit",
+	"author": "VolkoV",
+	"version": "2.2.0",
+	"url": "https://www.garetien.de",
+	"descriptionmsg": "templateedit-description",
+	"license-name": "GPL-2.0-or-later",
+	"type": "specialpage",
+	"requires": {
+		"MediaWiki": ">= 1.44.0"
+	},
+	"AutoloadClasses": {
+		"TemplateEditParser": "TemplateEditParser.php",
+		"TemplateEdit": "TemplateEdit.php"
+	},
+	"MessagesDirs": {
+		"TemplateEdit": [
+			"i18n"
+		]
+	},
+	"ExtensionMessagesFiles": {
+		"TemplateEditAlias": "TemplateEdit.alias.php"
+	},
+	"Hooks": {
+		"SidebarBeforeOutput": "TemplateEdit::onSidebarBeforeOutput"
+	},
+	"SpecialPages": {
+		"TemplateEdit": "TemplateEdit"
+	},
+	"manifest_version": 2
+}
